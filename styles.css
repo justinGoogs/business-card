@@ -1,0 +1,74 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: garamond, serif; 
+}
+
+.avatar {
+    width: 145px;
+}
+img {
+    transition: transform .3s;
+}
+img:hover {
+   transform: scale(1.10); 
+}
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #2D6A4F;
+    color: #081C15;
+    border-bottom: 10px solid #1B4332;
+    font-weight: bold;
+    text-shadow: 1px 1px rgba(149, 213, 178, 0.45);
+    
+    
+    
+   
+        
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+.aboutMe {
+    animation-name: aboutMe;
+    animation-duration: 4s;
+    position: relative;
+}
+
+@keyframes aboutMe {
+    0% {top: 0px; left: 0px;}
+    25% {top: 0px; left: 45px;}
+    50% {top: 0px; left: -50px;}
+    75% {top: 0px; left: -25px; left: 25px;}
+    100% {top: 0px; left: 0;}
+   
+    
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s)
+- add border radius
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
